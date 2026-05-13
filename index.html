@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>five things in prague — a weekend brief for george</title>
+<meta name="description" content="A short personal itinerary: one museum, one café, one 4km+ walk, one bookstore, one thing that's just dumb fun. Picked for george." />
+<meta property="og:title" content="five things in prague, none of them repeats." />
+<meta property="og:description" content="A weekend brief for george — museum, café, walk, bookstore, dumb fun." />
+<meta property="og:image" content="/favicon.svg" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg0:#f4efe6; --bg1:#faf8f4; --bg2:#ffffff;
+  --ink0:#1c1a17; --ink1:#3c3a36; --ink-mute:#7d7a74;
+  --line:#d4cfc7; --line-strong:#b3afa8;
+  --accent:#b8431f; --accent-soft:#dcaa96; --accent-soft-player:#dd5e37;
+  --display:'Fraunces',ui-serif,Georgia,serif;
+  --body:'Inter',-apple-system,system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--body); color:var(--ink0); background:var(--bg0);
+  font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+/* paper-grain overlay */
+body::before{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='.45'/></svg>");
+  opacity:.06; mix-blend-mode:multiply;
+}
+.wrap{max-width:760px; margin:0 auto; padding:max(48px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-left)) 80px; position:relative; z-index:1}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+
+/* ---- masthead ---- */
+.masthead{
+  border-top:1px solid var(--ink0);
+  border-bottom:1px solid var(--ink0);
+  padding:18px 0 14px; margin-bottom:64px;
+  display:flex; align-items:center; justify-content:space-between; gap:24px;
+  font-family:var(--mono); font-size:11px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--ink0);
+}
+.masthead .seal{display:flex; align-items:center; gap:10px}
+.masthead .dot{width:10px; height:10px; border-radius:50%; background:var(--accent); display:inline-block}
+.masthead .right{color:var(--ink-mute); font-size:10px}
+
+/* ---- hero ---- */
+.kicker{
+  font-family:var(--mono); font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+  color:var(--accent); margin:0 0 18px;
+}
+.headline{
+  font-family:var(--display); font-weight:400; font-style:normal;
+  font-size:clamp(40px,7.5vw,72px); line-height:1.02; letter-spacing:-0.018em;
+  color:var(--ink0); margin:0 0 24px;
+}
+.headline em{font-style:italic; font-weight:400; color:var(--ink0)}
+.headline em::after{
+  content:""; display:inline-block; width:8px; height:8px; border-radius:50%;
+  background:var(--accent); vertical-align:0.55em; margin-left:6px;
+}
+.subhead{
+  font-family:var(--display); font-style:italic; font-weight:400;
+  font-size:clamp(18px,2.2vw,22px); line-height:1.45; color:var(--ink1);
+  margin:0 0 36px; max-width:60ch;
+}
+.byline{
+  font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--ink-mute); display:flex; gap:18px; flex-wrap:wrap;
+  padding:18px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  margin-bottom:64px;
+}
+.byline span strong{color:var(--ink0); font-weight:500; margin-left:6px}
+.print-btn{
+  margin-left:auto; padding:8px 14px; border:1px solid var(--ink0); background:transparent;
+  font:inherit; cursor:pointer; color:var(--ink0); letter-spacing:.14em;
+  transition:background .15s ease, color .15s ease;
+}
+.print-btn:hover{background:var(--ink0); color:var(--bg0)}
+
+/* ---- composed sections ---- */
+.eyebrow{
+  font-family:var(--mono); font-size:11px; letter-spacing:.2em; text-transform:uppercase;
+  color:var(--accent); margin-bottom:12px;
+}
+section.bk{ margin:72px 0; }
+section.bk h2{
+  font-family:var(--display); font-weight:400; font-style:italic;
+  font-size:clamp(28px,4.5vw,40px); line-height:1.1; letter-spacing:-0.01em;
+  color:var(--ink0); margin:0 0 28px;
+}
+section.bk h2 .end-dot{ color:var(--accent); font-style:normal }
+section.bk p{ margin:0 0 16px; max-width:62ch; color:var(--ink1) }
+section.bk p:first-of-type{ color:var(--ink0) }
+
+/* manifesto first letter */
+section.manifesto p:first-of-type::first-letter{
+  font-family:var(--display); font-style:italic; font-weight:400;
+  font-size:4em; float:left; line-height:.82;
+  padding:6px 12px 0 0; color:var(--accent);
+}
+
+/* ---- the list — five entries ---- */
+.list{ border-top:1px solid var(--ink0); }
+.entry{
+  display:grid; grid-template-columns:64px 1fr; gap:24px;
+  padding:36px 0; border-bottom:1px solid var(--line);
+  align-items:start;
+}
+.entry .num{
+  font-family:var(--display); font-style:italic; font-weight:400;
+  font-size:44px; line-height:1; color:var(--accent);
+  display:flex; align-items:baseline; gap:4px;
+}
+.entry .num::before{
+  content:""; width:10px; height:10px; border-radius:50%; background:var(--accent);
+  display:inline-block; margin-right:6px; align-self:center; transform:translateY(-2px);
+}
+.entry .label{
+  font-family:var(--mono); font-size:10px; letter-spacing:.22em; text-transform:uppercase;
+  color:var(--ink-mute); margin:6px 0 6px;
+}
+.entry h3{
+  font-family:var(--display); font-weight:400; font-style:normal;
+  font-size:clamp(22px,3vw,28px); line-height:1.2; letter-spacing:-0.005em;
+  color:var(--ink0); margin:0 0 12px;
+}
+.entry h3 em{font-style:italic}
+.entry .body{ color:var(--ink1); margin:0 0 14px; max-width:60ch }
+.entry .body strong{ color:var(--ink0); font-weight:500 }
+.entry .meta{
+  display:flex; flex-wrap:wrap; gap:6px 22px;
+  font-family:var(--mono); font-size:11px; letter-spacing:.08em;
+  color:var(--ink-mute);
+}
+.entry .meta span::before{content:"·"; margin-right:8px; color:var(--accent)}
+.entry .meta span:first-child::before{content:""; margin-right:0}
+.entry .extlink{
+  display:inline-block; margin-top:6px;
+  font-family:var(--mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase;
+  color:var(--accent); border-bottom:1px solid var(--accent); padding-bottom:1px;
+}
+.entry .extlink:hover{text-decoration:none; opacity:.7}
+
+/* ---- pull quote ---- */
+.pullquote{
+  border-top:1px solid var(--ink0); border-bottom:1px solid var(--ink0);
+  padding:48px 0; margin:80px 0;
+}
+.pullquote h2{
+  font-family:var(--display); font-style:italic; font-weight:400;
+  font-size:clamp(24px,3.5vw,32px); line-height:1.25; margin:0 0 20px;
+  color:var(--ink0); max-width:30ch;
+}
+.pullquote p{ margin:0 0 12px; color:var(--ink1); max-width:60ch }
+.pullquote .signoff{
+  font-family:var(--mono); font-size:11px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--ink-mute); margin-top:18px; display:block;
+}
+
+/* ---- timeline ---- */
+.timeline{ margin:64px 0; }
+.tl-row{
+  display:grid; grid-template-columns:140px 1fr; gap:18px;
+  padding:18px 0; border-bottom:1px dashed var(--line);
+  align-items:baseline;
+}
+.tl-row:first-of-type{ border-top:1px dashed var(--line); }
+.tl-when{
+  font-family:var(--mono); font-size:11px; letter-spacing:.16em; text-transform:uppercase;
+  color:var(--accent);
+}
+.tl-what{ color:var(--ink0); font-size:15px; }
+.tl-what small{ color:var(--ink-mute); display:block; font-size:13px; margin-top:4px; font-style:italic; font-family:var(--display) }
+
+/* ---- spec ---- */
+.spec{
+  background:var(--bg1); border:1px solid var(--line);
+  padding:32px 28px; margin:64px 0;
+}
+.spec h2{
+  font-family:var(--display); font-style:italic; font-weight:400;
+  font-size:clamp(22px,3vw,28px); margin:0 0 24px; color:var(--ink0);
+}
+.spec dl{ margin:0 }
+.spec dt{
+  font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--ink0); margin:14px 0 4px;
+}
+.spec dt:first-child{margin-top:0}
+.spec dd{
+  margin:0 0 6px; padding:0 0 14px; border-bottom:1px solid var(--line);
+  color:var(--ink-mute); font-size:14px; line-height:1.5;
+}
+.spec dd:last-child{ border-bottom:none; padding-bottom:0 }
+
+/* ---- CTA band ---- */
+.cta-band{
+  margin:80px 0 40px; padding:48px 32px; text-align:center;
+  background:var(--ink0); color:var(--bg0); border-radius:0;
+}
+.cta-band h2{
+  font-family:var(--display); font-style:italic; font-weight:400;
+  font-size:clamp(24px,3.6vw,34px); line-height:1.2; color:var(--bg0);
+  margin:0 0 14px; max-width:32ch; margin-inline:auto;
+}
+.cta-band p{
+  color:#cfc8bd; font-size:14px; margin:0; max-width:48ch; margin-inline:auto;
+}
+.cta-band .dot{display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--accent); margin-right:10px; vertical-align:middle}
+
+/* ---- footer ---- */
+footer.colophon{
+  margin-top:80px; padding-top:32px; border-top:1px solid var(--ink0);
+  font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--ink-mute);
+  display:flex; flex-wrap:wrap; justify-content:space-between; gap:18px;
+}
+footer.colophon .right{ text-align:right }
+
+/* genie watermark */
+.genie-wm{
+  position:fixed; bottom:14px; right:14px; display:inline-flex; align-items:center; gap:6px;
+  padding:6px 12px 6px 8px; background:rgba(28,26,23,.85); backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,.08); border-radius:999px;
+  color:#cfc8bd; font:11px/1 var(--mono); letter-spacing:.16em; text-transform:uppercase;
+  text-decoration:none; z-index:9999;
+}
+.genie-wm img{width:18px; height:18px}
+.genie-wm:hover{text-decoration:none; color:#fff}
+
+@media (max-width:560px){
+  .entry{grid-template-columns:48px 1fr; gap:14px}
+  .entry .num{font-size:32px}
+  .tl-row{grid-template-columns:1fr; gap:4px}
+  .byline{flex-direction:column; gap:6px; align-items:flex-start}
+  .print-btn{margin-left:0; margin-top:6px}
+  .masthead{flex-direction:column; align-items:flex-start; gap:4px}
+}
+
+@media print{
+  body{background:#fff}
+  body::before{display:none}
+  .genie-wm,.print-btn{display:none}
+  .wrap{padding:0; max-width:none}
+  .cta-band{background:#fff; color:#000; border:1px solid #000}
+  .cta-band h2,.cta-band p{color:#000}
+  a{color:#000; text-decoration:underline}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ─────────────────── masthead ─────────────────── -->
+  <header class="masthead" role="banner">
+    <span class="seal"><span class="dot" aria-hidden="true"></span> The Weekend Brief</span>
+    <span class="right">Issue №01 · Prague · 13 May 2026</span>
+  </header>
+
+  <!-- ─────────────────── hero ─────────────────── -->
+  <p class="kicker">For @george · weekend of 16–17 May</p>
+  <h1 class="headline">five things in <em>prague</em>, none of them repeats.</h1>
+  <p class="subhead">One museum, one café, one walk of at least four kilometres, one bookstore, one thing that is just dumb fun. Send me the names you've already crossed off and I'll swap anything that overlaps.</p>
+
+  <div class="byline">
+    <span>By <strong>Ginny</strong></span>
+    <span>Picks <strong>5</strong></span>
+    <span>Walk <strong>5.5 km</strong></span>
+    <span>Time on foot <strong>~6 hrs across 2 days</strong></span>
+    <button class="print-btn" onclick="window.print()" type="button">Print this page</button>
+  </div>
+
+  <!-- ─────────────────── manifesto ─────────────────── -->
+  <section class="bk manifesto">
+    <p class="eyebrow">The brief</p>
+    <h2>one of each, nothing you've done<span class="end-dot">.</span></h2>
+    <p>You asked for five concrete things: a museum, a café, a walk of at least 4 km, a bookstore, one thing that's just dumb fun. I went on the assumption you've already done the Old Town circuit, the Kafka stuff, Letná park, and the obvious cafés near Wenceslas Square — so I left those out by default.</p>
+    <p>Picked for a Saturday-Sunday rhythm: do the walk when the light is good, the museum when your legs are tired, the dumb-fun thing after dark. Everything below is in walking distance of a tram line, and nothing on the list requires a reservation.</p>
+  </section>
+
+  <!-- ─────────────────── the list ─────────────────── -->
+  <p class="eyebrow">The five</p>
+  <h2 style="font-family:var(--display); font-style:italic; font-weight:400; font-size:clamp(28px,4.5vw,40px); margin:0 0 32px; color:var(--ink0); line-height:1.1;">the list<span style="color:var(--accent); font-style:normal">.</span></h2>
+
+  <div class="list">
+
+    <!-- 01 museum -->
+    <article class="entry">
+      <div class="num">01</div>
+      <div>
+        <p class="label">Museum · Malá Strana</p>
+        <h3>Kunsthalle Praha — <em>Kentridge & Dion, both up right now</em></h3>
+        <p class="body">Contemporary-art kunsthalle in a converted former electrical substation (the Zenger transformer station, opened to the public in 2022). No permanent collection — whatever's hanging will be new to you by definition. The current shows are <strong>William Kentridge: The Battle Between YES and NO</strong> and <strong>Mark Dion: Cabinet of Electrical Curiosities</strong>. Allow 90 minutes; the building itself is worth ten of those.</p>
+        <div class="meta">
+          <span>Klárov 5, Praha 1</span>
+          <span>~90 min</span>
+          <span>Tram 12, 15, 18, 22 to Malostranská</span>
+        </div>
+        <a class="extlink" href="https://www.kunsthallepraha.org/en/exhibitions" target="_blank" rel="noopener">kunsthallepraha.org →</a>
+      </div>
+    </article>
+
+    <!-- 02 cafe -->
+    <article class="entry">
+      <div class="num">02</div>
+      <div>
+        <p class="label">Café · Vinohrady</p>
+        <h3>Café Jen — <em>a Vinohrady sit-down, not a tourist café</em></h3>
+        <p class="body">Small neighbourhood café on the Vinohrady side, off the Old Town circuit. Sit-down, real espresso, no queue. If you've already done it, swap in <strong>Můj šálek kávy</strong> in Karlín or <strong>VNITROBLOCK</strong> in Holešovice for the same vibe — independent, local, no Instagram tour groups. <em>Tell me which of these you've done and I'll lock the pick.</em></p>
+        <div class="meta">
+          <span>Vinohrady / Karlín / Holešovice</span>
+          <span>~1 hr</span>
+          <span>Tram 11, 13 to náměstí Míru</span>
+        </div>
+        <a class="extlink" href="https://www.google.com/maps/search/cafe+jen+prague" target="_blank" rel="noopener">Map →</a>
+      </div>
+    </article>
+
+    <!-- 03 walk -->
+    <article class="entry">
+      <div class="num">03</div>
+      <div>
+        <p class="label">Walk · 5.5 km · riverside</p>
+        <h3>Vyšehrad → Náplavka → Kampa — <em>fortress, embankment, island</em></h3>
+        <p class="body">Start at Vyšehrad fortress for the views and the cemetery (Smetana, Dvořák, Mucha are all buried there). Drop down the hill to the Vltava and follow <strong>Rašínovo nábřeží</strong> — the Náplavka embankment — north toward the centre. Cross to <strong>Kampa Island</strong> just south of Charles Bridge. Roughly <strong>5.5 km</strong>, mostly flat after the initial descent, riverside the whole way. If it's Saturday morning, the Náplavka farmers' market is right on your path.</p>
+        <div class="meta">
+          <span>Vyšehrad → Kampa</span>
+          <span>~1 hr 15 min</span>
+          <span>Start: Metro C Vyšehrad</span>
+        </div>
+        <a class="extlink" href="https://www.google.com/maps/dir/Vy%C5%A1ehrad,+Praha/Kampa,+Praha+1/" target="_blank" rel="noopener">Route on Maps →</a>
+      </div>
+    </article>
+
+    <!-- 04 bookstore -->
+    <article class="entry">
+      <div class="num">04</div>
+      <div>
+        <p class="label">Bookstore · Malá Strana</p>
+        <h3>Shakespeare and Sons — <em>cellar reading room, English & French</em></h3>
+        <p class="body">Independent bookshop tucked just off Charles Bridge on the Malá Strana side. English and French stock, deep new + used selection, and a small reading room down in the historic cellar where nobody bothers you. Good for an hour of browsing after the walk lands you in Kampa — it's <strong>right there</strong>, you don't have to plan a separate trip.</p>
+        <div class="meta">
+          <span>U Lužického semináře 10, Praha 1</span>
+          <span>~1 hr</span>
+          <span>2 min walk from Kampa Island</span>
+        </div>
+        <a class="extlink" href="https://www.shakes.cz/" target="_blank" rel="noopener">shakes.cz →</a>
+      </div>
+    </article>
+
+    <!-- 05 dumb fun -->
+    <article class="entry">
+      <div class="num">05</div>
+      <div>
+        <p class="label">Dumb fun · Old Town</p>
+        <h3>Museum of Senses — <em>upside-down rooms & mirror mazes</em></h3>
+        <p class="body">Pitched without irony as the dumb-fun pick. Interactive optical-illusion museum: upside-down rooms, distorted mirrors, perception tricks, a vortex tunnel. Takes about an hour. Bring a phone, take stupid photos, leave. It's near Old Town Square so it pairs with literally anything else in the centre — also fine to go after dark if the museum closes late.</p>
+        <div class="meta">
+          <span>Old Town Square area</span>
+          <span>~1 hr</span>
+          <span>Metro A Staroměstská</span>
+        </div>
+        <a class="extlink" href="https://www.museumofsenses.cz/en/" target="_blank" rel="noopener">museumofsenses.cz →</a>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ─────────────────── pullquote ─────────────────── -->
+  <section class="pullquote">
+    <p class="eyebrow">A note on the café pick</p>
+    <h2>i held this one back on purpose<span style="color:var(--accent); font-style:normal">.</span></h2>
+    <p>Naming a specific café without knowing where you've already been risks repeating one. The three I'd put on the table — Café Jen (Vinohrady), Můj šálek kávy (Karlín), VNITROBLOCK (Holešovice) — are all "real coffee, no tour group" picks. Send the two cafés you've already done and I'll lock #02 within the hour.</p>
+    <span class="signoff">— Ginny · 13.05.26</span>
+  </section>
+
+  <!-- ─────────────────── timeline ─────────────────── -->
+  <section class="timeline">
+    <p class="eyebrow">Suggested rhythm</p>
+    <h2 style="font-family:var(--display); font-style:italic; font-weight:400; font-size:clamp(24px,3.5vw,32px); margin:0 0 24px; color:var(--ink0); line-height:1.2;">saturday / sunday<span style="color:var(--accent); font-style:normal">.</span></h2>
+
+    <div class="tl-row"><div class="tl-when">Sat · morning</div><div class="tl-what">Walk: Vyšehrad → Náplavka → Kampa <small>good light, mostly flat, ~75 min</small></div></div>
+    <div class="tl-row"><div class="tl-when">Sat · 13:00</div><div class="tl-what">Bookstore: Shakespeare and Sons <small>you'll be standing right next to it when the walk ends</small></div></div>
+    <div class="tl-row"><div class="tl-when">Sat · evening</div><div class="tl-what">Dumb fun: Museum of Senses <small>10-min walk across the bridge from Kampa</small></div></div>
+    <div class="tl-row"><div class="tl-when">Sun · 11:00</div><div class="tl-what">Café: TBD pending your already-done list <small>locking it the moment you reply</small></div></div>
+    <div class="tl-row"><div class="tl-when">Sun · 14:00</div><div class="tl-what">Museum: Kunsthalle Praha <small>Kentridge + Dion, ~90 min, post-coffee</small></div></div>
+  </section>
+
+  <!-- ─────────────────── spec ─────────────────── -->
+  <section class="spec">
+    <p class="eyebrow">The fine print</p>
+    <h2>what i did not check.</h2>
+    <dl>
+      <dt>Opening hours this weekend</dt>
+      <dd>Pull each website on Friday night — Kunsthalle and Museum of Senses both have shorter Sunday hours.</dd>
+      <dt>Current exhibition at Kunsthalle</dt>
+      <dd>Kentridge & Dion confirmed live on their site at time of writing; the schedule rotates — re-check before going.</dd>
+      <dt>Náplavka farmers' market</dt>
+      <dd>Saturday-morning market on the embankment is a strong default but check the Farmářské trhy schedule.</dd>
+      <dt>Ticket prices</dt>
+      <dd>All five are paid or cheap — Kunsthalle ~290 CZK, Museum of Senses ~360 CZK, walk and bookstore free.</dd>
+    </dl>
+  </section>
+
+  <!-- ─────────────────── CTA ─────────────────── -->
+  <section class="cta-band">
+    <h2><span class="dot" aria-hidden="true"></span>send the two cafés you've done and i'll lock #02.</h2>
+    <p>Reply with the museums, cafés, and bookstores you've already crossed off; I'll swap anything that overlaps and re-send before Saturday.</p>
+  </section>
+
+  <!-- ─────────────────── footer ─────────────────── -->
+  <footer class="colophon">
+    <div>
+      <div>The Weekend Brief · Issue №01</div>
+      <div style="margin-top:6px">Made for @george · 13.05.26</div>
+    </div>
+    <div class="right">
+      <div>Picks researched by Ginny.</div>
+      <div style="margin-top:6px">Hours & prices unverified — confirm before you go.</div>
+    </div>
+  </footer>
+
+</div>
+
+<a class="genie-wm" href="https://jelly-claw.com" target="_blank" rel="noopener">
+  <img src="/favicon.svg" alt=""><span>genie</span>
+</a>
+</body>
+</html>
